@@ -6,7 +6,7 @@ PolyTrack 0.6.3 / PolyModLoader 0.6.3.
 
 Add this URL in PML:
 
-`https://cdn.polymodloader.com/gh/rtdekid-source/object-contact-highlight/`
+`https://cdn.polymodloader.com/gh/rtdekid-source/object-contact-highlight/main/`
 
 ## Controls
 
